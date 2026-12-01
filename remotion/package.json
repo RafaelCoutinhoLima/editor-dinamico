@@ -10,14 +10,17 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.536",
-    "@remotion/fonts": "4.0.536",
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "remotion": "4.0.536"
+    "remotion": "4.0.547"
   },
   "devDependencies": {
     "@types/react": "19.2.2",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0"
   }
 }
