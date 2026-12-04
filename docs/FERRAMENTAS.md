@@ -65,6 +65,12 @@ Pesquisa de 2026-11-08: o que OpusClip, CapCut, Premiere Auto Reframe, DaVinci S
    - Para 60 fps sem engasgo: `--fps 60` usa `minterpolate=mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1` (com `tpad` no fim para cobrir a duração e `scd` para não misturar corte); ~18 s de CPU por segundo de clipe 1080p, pico 1,2 GB. `--interp rife` chama o `rife-ncnn-vulkan` se instalado; `blend` e `dup` como alternativas.
    - No navegador: pool de 6 `<img>` com `decode()`, o `seek` só resolve com o quadro decodificado; determinístico com seek fora de ordem e com 1 ou 4 workers; memória estável (~0,8 GB por Chrome).
 
+13. **Ideias do Open Higgsfield** (a fazer; pesquisa em [OPEN_HIGGSFIELD.md](OPEN_HIGGSFIELD.md)).
+   - Juiz automático da foto antes do `edin animar` (mão, duplicata, enquadramento) e juiz de continuidade depois de cada clipe, ligado ao `critico-de-edicao`.
+   - `--lote` encadeando clipes pelo último quadro (`"continua_de"`), pulando o que já está pronto e com teto de tentativas e de minutos de GPU.
+   - Testar o Wan Fun Camera 1.3B no streaming por bloco do `video_worker.py` (câmera nomeada sobre a foto com os ids do `higgsfield-camera.md`).
+   - Opcional: `edin animar --motor comfy` mandando o job para um ComfyUI remoto (Colab) quando a GPU local não basta.
+
 ## Lições de reenquadramento 16:9 → 9:16
 
 - Os profissionais remontam o layout de motion e texto para o vertical em vez de recortar. Usam "Fill" com rastreio para live-action e "Fit" com fundo da própria cena, nunca faixa sólida.

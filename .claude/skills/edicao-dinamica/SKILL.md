@@ -206,6 +206,7 @@ Rafael (12/11): "quero que gere [pessoas] realísticas também". Duas fontes, mi
 - **Pessoa no quadro = clipe com movimento, não foto parada.** `edin animar foto.png "what the person DOES" -o clipe.mp4 --duracao 3` (FastWan 2.2 local, Apache 2.0, ~4,5 min por clipe de 3 s, 1080x1920 a 24 fps); `--qualidade` usa o Wan 2.2 completo (~27 min por clipe, preserva melhor rosto e cor; só 1 ou 2 planos-chave). Gere 2 a 3 seeds; o FastWan às vezes salta nos 3 primeiros quadros (corte-os) e troca cabelo/rosto. `docs/VIDEO_IA.md`.
 - No kit: `edin quadros clipe.mp4 --fps 60 --interp mci` e `EdinVideo.clipe(el, {...})` (determinístico, camada com `data-sobra="0.05"`). Foto com parallax só para aérea, detalhe ou plano de 1 s.
 - **Narração:** sem chave do ElevenLabs, `edin tts roteiro.txt --local` (Kokoro `pm_alex`, CPU, grátis; "LoopEdu" pronunciado "Lup Edú"); com chave, voz Yuri. Corte seco no ataque da palavra que abre cada frase; texto na tela = a fala em blocos de 2 a 4 palavras.
+- Fluxo de produção a copiar (juiz da foto antes de animar, juiz de continuidade depois, encadear clipes pelo último quadro, lote retomável): `docs/OPEN_HIGGSFIELD.md`. Os modelos dele pedem 16 GB ou mais; aqui continua tudo local.
 - Linguagem de referência: [references/referencia-atletia.md](references/referencia-atletia.md) (outro nicho: copiar só a linguagem, nunca as cenas de esporte).
 
 Regras para fotos realistas:

@@ -105,6 +105,7 @@ Sem `-o`, os vídeos saem organizados: finais em `videos/AAAA-MM-DD_formato.mp4`
 - [docs/REGRAS.md](docs/REGRAS.md): regras de edição (o que nunca fazer).
 - [docs/MOTION.md](docs/MOTION.md): motion design com Remotion.
 - [docs/IMAGEM.md](docs/IMAGEM.md): fotos realistas (SDXL + Lightning), profundidade e parallax 3D no kit HTML; requisitos, modelos e licenças.
+- [docs/OPEN_HIGGSFIELD.md](docs/OPEN_HIGGSFIELD.md): o pacote comunitário Open Higgsfield (ComfyUI), o que cabe nesta máquina e o que vale copiar.
 
 ## Licenças
 
