@@ -33,6 +33,7 @@ igual).
 | LTX-Video 2B 0.9.8 distilled | LTX Open Weights (grátis abaixo de US$ 10 mi/ano de receita, acima precisa de licença paga) | sim | não testado: licença com teto, codificador T5 de 19 GB em fp32 para baixar a 4 a 8 MB/s, e o 2B é conhecido por rosto e mãos que derretem em gente andando |
 | Wan2.1 I2V 14B, Wan2.2 I2V A14B, LTX 13B, HunyuanVideo/FramePack 13B | Apache / Tencent Hunyuan Community (FramePack) | não: 14 a 28 GB de pesos; FramePack pede ~64 GB de RAM para o swap dele | descartados |
 | Wan2.1 1.3B | Apache 2.0 | sim | só texto para vídeo (não parte da foto) |
+| Wan2.1/2.2 Fun Camera 1.3B, Fun Control 1.3B (via Open Higgsfield, `docs/OPEN_HIGGSFIELD.md`) | Apache 2.0 | talvez: ~8 a 12 GB no tier do Open Higgsfield; a testar com o streaming por bloco | não testado: câmera nomeada sobre a foto e vídeo guiado por pose |
 | CogVideoX-5B-I2V | CogVideoX License (comercial com cadastro e teto) | sim, 720x480 a 8 fps | descartado: resolução e fps baixos, licença restrita |
 
 Por que o TI2V-5B: é o único modelo aberto, com licença livre para uso comercial, que gera 720p a 24 fps a

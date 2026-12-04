@@ -165,6 +165,7 @@ Só quando Rafael pedir **explicitamente** ângulos de IA em cima de filmagem re
 - Geração ruim (pessoa diferente, membro deformado): refaz uma vez; falhou de novo, fica o plano original.
 - **Áudio original contínuo** por cima de tudo (descarta o áudio dos clipes gerados); duração final igual à original ±0,1 s; grade de quadros para conferir.
 - Vídeo acima de 30 s: avisar numa linha quantas gerações serão feitas (custa crédito).
+- **Backend grátis: Open Higgsfield** (pacote comunitário de skills sobre ComfyUI, `docs/OPEN_HIGGSFIELD.md`). Usa no lugar dos créditos quando houver um ComfyUI com 16 GB ou mais (Colab serve): rosto visível com `control-to-video` guiado pela pose do trecho; sem boca visível com `camera-control` (Wan Fun Camera) e movimento curto com os ids desta página (`orbit-360`, `dolly-in`, `crane-up`; o `arc-left-45` dele não existe aqui, traduzir para o id mais próximo). Na RTX 4050 de 6 GB não roda.
 
 Fora desse caso, o Higgsfield serve só de dicionário: os nomes desta página.
 
